@@ -1,5 +1,7 @@
 # FLSUN_theme
 
+> **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater).** Install FLSUN_Updater once, then turn on `flsun_theme` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. The manual steps under [Install](#install) still work.
+
 > **Parts:** the printers, boards, readers and other gear that go with this project are listed at [projects.die-hard.net/gear](https://projects.die-hard.net/gear) (Amazon affiliate links).
 
 The FLSun theme for Mainsail and Fluidd on the **FLSun T1 Pro**, installed as a plugin and kept up to date through Mainsail's and Fluidd's update manager.
