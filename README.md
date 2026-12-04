@@ -5,9 +5,11 @@
   </picture>
 </p>
 
-# FLSUN_theme
+# DeltaKit Theme (deltakit-theme)
 
-> **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater).** Install FLSUN_Updater once, then turn on `flsun_theme` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. The manual steps under [Install](#install) still work.
+*Formerly FLSUN_theme. Part of DeltaKit, the plugin family for the FLSun T1 and T1 Pro. Folder, plugin and macro names on the printer are unchanged.*
+
+> **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/deltakit-updater).** Install FLSUN_Updater once, then turn on `flsun_theme` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. The manual steps under [Install](#install) still work.
 
 > **Parts:** the printers, boards, readers and other gear that go with this project are listed at [projects.die-hard.net/gear](https://projects.die-hard.net/gear) (Amazon affiliate links).
 
@@ -28,11 +30,11 @@ Fluidd gets a theme called **FLSUN** that uses the same logo: pick it in Fluidd'
 | `fluidd/logo_flsun.svg` | The logo for the FLSUN preset; it shows `theme/sidebar-logo.png` |
 | `fluidd/custom.css` | Fits the wide logo into Fluidd's background logo spot |
 
-Fluidd lists its theme presets from `config.json` in its own folder (`~/fluidd`), and every Fluidd update replaces that file. With [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater) managing Fluidd, the FLSUN preset is added back after each update. Otherwise, run `~/FLSUN_theme/fluidd_preset.py add` after updating Fluidd.
+Fluidd lists its theme presets from `config.json` in its own folder (`~/fluidd`), and every Fluidd update replaces that file. With [FLSUN_Updater](https://github.com/DIEHARDave/deltakit-updater) managing Fluidd, the FLSUN preset is added back after each update. Otherwise, run `~/FLSUN_theme/fluidd_preset.py add` after updating Fluidd.
 
 ## Install
 
-If you use [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater), set `flsun_theme: yes` in `flsun_plugins.cfg`, or run `ENABLE_PLUGIN NAME=flsun_theme` in the console.
+If you use [FLSUN_Updater](https://github.com/DIEHARDave/deltakit-updater), set `flsun_theme: yes` in `flsun_plugins.cfg`, or run `ENABLE_PLUGIN NAME=flsun_theme` in the console.
 
 To install by hand, SSH into the printer as `pi` (the default password is `1`).
 
@@ -40,7 +42,7 @@ To install by hand, SSH into the printer as `pi` (the default password is `1`).
 
    ```sh
    sudo ntpdate -u -b time.google.com
-   curl -fsSL --cacert /etc/ssl/certs/ca-certificates.crt https://raw.githubusercontent.com/DIEHARDave/FLSUN_theme/main/prepare.sh | bash
+   curl -fsSL --cacert /etc/ssl/certs/ca-certificates.crt https://raw.githubusercontent.com/DIEHARDave/deltakit-theme/main/prepare.sh | bash
    ```
 
    Don't use `timedatectl set-ntp true`: on this image it stops the time service rather than starting it.
@@ -49,7 +51,7 @@ To install by hand, SSH into the printer as `pi` (the default password is `1`).
 
    ```sh
    cd ~
-   git clone https://github.com/DIEHARDave/FLSUN_theme.git
+   git clone https://github.com/DIEHARDave/deltakit-theme.git FLSUN_theme
    ~/FLSUN_theme/install.sh
    ```
 
