@@ -1,3 +1,10 @@
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/logo/deltakit-theme-logo-dark.png">
+    <img src="docs/logo/deltakit-theme-logo.png" alt="DeltaKit Theme logo: a delta printer with a theme badge" width="520">
+  </picture>
+</p>
+
 # FLSUN_theme
 
 > **Easiest install: use [FLSUN_Updater](https://github.com/DIEHARDave/FLSUN_Updater).** Install FLSUN_Updater once, then turn on `flsun_theme` in its **PLUGINS** window (a button in Mainsail's and Fluidd's Macros panel). It installs this plugin, keeps it updated and can remove it again. The manual steps under [Install](#install) still work.
